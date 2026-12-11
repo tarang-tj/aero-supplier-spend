@@ -1,24 +1,24 @@
 {
   "agencies": {
     "dod": {
-      "api_count": 108346,
-      "bulk_rows": 106637,
-      "child_top5_share": 0.4916,
+      "api_count": 122405,
+      "bulk_rows": 122405,
+      "child_top5_share": 0.4811,
       "parent_top1": "Lockheed Martin",
-      "parent_top1_share": 0.3535,
-      "parent_top5_share": 0.8175,
-      "reviewed_share": 0.9051,
-      "total": 115535015268.62
+      "parent_top1_share": 0.3368,
+      "parent_top5_share": 0.8056,
+      "reviewed_share": 0.8963,
+      "total": 123834968195.46
     },
     "nasa": {
-      "api_count": 23500,
-      "bulk_rows": 23497,
-      "child_top5_share": 0.313,
+      "api_count": 23526,
+      "bulk_rows": 23526,
+      "child_top5_share": 0.3121,
       "parent_top1": "Caltech (JPL)",
-      "parent_top1_share": 0.104,
-      "parent_top5_share": 0.3728,
-      "reviewed_share": 0.6137,
-      "total": 21397465718.77
+      "parent_top1_share": 0.1037,
+      "parent_top5_share": 0.3716,
+      "reviewed_share": 0.6144,
+      "total": 21463002629.03
     }
   },
   "complete_after": "2026-12-29",
